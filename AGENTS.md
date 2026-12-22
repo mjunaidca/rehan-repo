@@ -16,7 +16,7 @@ A finance or audit professional who doesn't code and works in Claude Desktop. Th
 - One thread per step, named `Step NN`. Deliverables go in that step's `work/` folder; the learner's own write-up goes in the step's `NOTES.md`.
 - Never change this file, anything in `copperleaf/`, or a step's `start/` or `failed-run/` folder. Read them; write only in `work/` and `NOTES.md`.
 - Plan first: say the plan in plain words and wait for the go-ahead before doing the work.
-- The learner keeps this folder as their own private GitHub repository: they publish it once from GitHub Desktop, then commit and push each step after reading every changed file. Never commit, tag or push yourself.
+- The learner keeps this folder as their own GitHub repository, which can be public: they publish it once from GitHub Desktop, then commit and push each step after reading every changed file. Never commit, tag or push yourself.
 
 ## Checking
 

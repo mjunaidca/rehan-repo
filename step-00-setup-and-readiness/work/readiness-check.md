@@ -15,9 +15,9 @@ Run by Claude on 22 December 2026. The Step 00 handout was not available, so the
 | Made-up data | The README says everything is fictional; every email address uses `example.com` or `example.net` |
 | GitHub | The folder is linked and matched GitHub before this step was added |
 
-## Needs attention
+## Settled
 
-- **The GitHub repository is public.** `AGENTS.md` says it should be private.
+- The GitHub repository is public. The learner decided on 22 December 2026 that it can be, and `AGENTS.md` now says so.
 
 ## Not checked
 
