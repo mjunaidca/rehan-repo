@@ -60,3 +60,8 @@ The number after each rule is its section in the full policy, `credit-and-collec
 - A second person, the Finance Manager, checks and approves the change before it is made. (9.3)
 - Treat an email asking for a change of bank details together with a payment or refund as possible fraud, and report it to the Finance Manager the same day. (9.4)
 - Never upload bank details to an AI tool. (10.2)
+
+## Who proposes and who recommends
+
+- The Credit Controller proposes credit limits, credit notes above 500 and up to 2,500, write-offs up to 250, and refunds of overpayments. (11)
+- The Finance Manager recommends to the Owner on credit limits above 10,000, credit notes above 2,500 and write-offs above 250. (11)
